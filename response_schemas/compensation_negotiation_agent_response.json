@@ -1,0 +1,46 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "69a079846e827eaf7ecbcfeb",
+  "description": "Manages salary negotiation strategy by analyzing budget constraints, market benchmarks, and candidate expectations to generate optimal offer recommendations and negotiation talking points",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommended_offer": "number",
+    "offer_justification": "string",
+    "negotiation_talking_points": [
+      "string"
+    ],
+    "market_benchmarks": {
+      "percentile_25": "number",
+      "percentile_50": "number",
+      "percentile_75": "number",
+      "data_source": "string"
+    },
+    "risk_assessment": "string",
+    "risk_level": "string",
+    "non_monetary_suggestions": [
+      "string"
+    ],
+    "strategy_summary": "string"
+  },
+  "example_response": {
+    "recommended_offer": 0,
+    "offer_justification": "sample string",
+    "negotiation_talking_points": [
+      "sample string"
+    ],
+    "market_benchmarks": {
+      "percentile_25": 0,
+      "percentile_50": 0,
+      "percentile_75": 0,
+      "data_source": "sample string"
+    },
+    "risk_assessment": "sample string",
+    "risk_level": "sample string",
+    "non_monetary_suggestions": [
+      "sample string"
+    ],
+    "strategy_summary": "sample string"
+  }
+}

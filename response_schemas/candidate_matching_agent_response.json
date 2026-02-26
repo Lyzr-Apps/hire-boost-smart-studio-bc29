@@ -1,0 +1,48 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "69a07983c60d82b8927ff073",
+  "description": "Performs semantic matching and AI-powered ranking to align sourced candidate profiles against open role requirements, producing scored compatibility rankings",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "matched_candidates": [
+      {
+        "name": "string",
+        "match_score": "number",
+        "skills_match_percentage": "number",
+        "top_matching_skills": [
+          "string"
+        ],
+        "gap_areas": [
+          "string"
+        ],
+        "experience_relevance": "string",
+        "match_rationale": "string",
+        "recommendation": "string"
+      }
+    ],
+    "role_summary": "string",
+    "total_evaluated": "number"
+  },
+  "example_response": {
+    "matched_candidates": [
+      {
+        "name": "sample string",
+        "match_score": 0,
+        "skills_match_percentage": 0,
+        "top_matching_skills": [
+          "sample string"
+        ],
+        "gap_areas": [
+          "sample string"
+        ],
+        "experience_relevance": "sample string",
+        "match_rationale": "sample string",
+        "recommendation": "sample string"
+      }
+    ],
+    "role_summary": "sample string",
+    "total_evaluated": 0
+  }
+}
